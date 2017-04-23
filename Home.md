@@ -30,7 +30,7 @@ When downloaded, the SDK root can be pointed to, which also triggers the makefil
 First prepare the bluetooth folder by downloading Bluetooth LE stacks and headers:
 
      cd bluetooth
-     ./download_ble_stacks.sh
+     ./download_ble_stack.sh
      cd -
 
 If the Bluetooth stacks has been downloaded, compile the target with the following command:
