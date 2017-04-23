@@ -27,12 +27,18 @@ The list below shows which version of the SDK that is supported for the various 
 
 When downloaded, the SDK root can be pointed to, which also triggers the makefile to include the bluetooth modules available in micropython. 
 
-If the SDK is downloaded at this located: /home/foobar/sdk_12.1, compile the target with the following command:
+First prepare the bluetooth folder by downloading Bluetooth LE stacks and headers:
 
-    make BOARD=pca10040 SD=s132 SDK_ROOT=/home/foobar/sdk_12.1/
+     cd bluetooth
+     ./download_ble_stacks.sh
+     cd -
+
+If the Bluetooth stacks has been downloaded, compile the target with the following command:
+
+    make BOARD=pca10040 SD=s132
     make sd
 
-The **make sd** will trigger a flash of the bluetooth stack before that application is flashed.
+The **make sd** will trigger a flash of the bluetooth stack before that application is flashed. Note that also **make sd** will perform a eraseall on the chip, which could cause 3rd party bootloaders to also be wiped.
 
 Note: further tuning of features to include in bluetooth or even setting up the device to use REPL over Bluetooth can be configured in the bluetooth_conf.h.
 
