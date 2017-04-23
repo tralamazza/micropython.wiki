@@ -38,7 +38,7 @@ If the Bluetooth stacks has been downloaded, compile the target with the followi
     make BOARD=pca10040 SD=s132
     make sd
 
-The **make sd** will trigger a flash of the bluetooth stack before that application is flashed. Note that **make sd** will perform a eraseall on the chip, which could cause 3rd party bootloaders to also be wiped.
+The **make sd** will trigger a flash of the bluetooth stack before that application is flashed. Note that **make sd** will perform a full erase of the chip, which could cause 3rd party bootloaders to also be wiped.
 
 Note: further tuning of features to include in bluetooth or even setting up the device to use REPL over Bluetooth can be configured in the bluetooth_conf.h.
 
