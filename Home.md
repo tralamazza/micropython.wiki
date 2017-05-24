@@ -14,19 +14,6 @@ Alternativly the target board could be defined:
 
 ## Compile and Flash with Bluetooth Stack
 
-First, you need to download the SDK containing a bluetooth stack from developer.nordicsemi.com
-The list below shows which version of the SDK that is supported for the various target boards:
-
-* micro:bit - SDK 10.0 (bluetooth peripheral role)
-* pca10000 - SDK 10.0 (bluetooth peripheral role)
-* pca10001 - SDK 10.0 (bluetooth peripheral role)
-* pca10028 - SDK 10.0 (bluetooth peripheral role)
-* pca10031 - SDK 10.0 (bluetooth peripheral role)
-* pca10040 - SDK 12.1 (bluetooth central/peripheral role)
-* pca10056 - SDK 12.1 (bluetooth central/peripheral role)
-
-When downloaded, the SDK root can be pointed to, which also triggers the makefile to include the bluetooth modules available in micropython. 
-
 First prepare the bluetooth folder by downloading Bluetooth LE stacks and headers:
 
      ./drivers/bluetooth/download_ble_stack.sh
